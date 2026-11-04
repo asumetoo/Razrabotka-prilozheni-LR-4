@@ -1,0 +1,16 @@
+{
+  "name": "lab4-avia-api",
+  "version": "1.0.0",
+  "description": "ЛР4. API авиакомпаний и авиарейсов",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  }
+}
