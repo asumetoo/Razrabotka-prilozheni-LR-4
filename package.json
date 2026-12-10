@@ -1,0 +1,15 @@
+{
+  "name": "lab6-avia-fetch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --configLoader native"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.3"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  }
+}
